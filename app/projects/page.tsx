@@ -176,12 +176,12 @@ export default function ProjectsPage() {
   return (
     <div className="portfolio-shell">
       <header className="site-header">
-        <Link className="wordmark" href="/">Alex Chen<span>.</span></Link>
+        <Link className="wordmark" href="/">Wang Jun Yong<span>.</span></Link>
         <nav className="main-nav" aria-label="Main navigation">
           <Link href="/">Home</Link>
           <Link className="active" href="/projects" aria-current="page">All Projects</Link>
         </nav>
-        <a className="contact-button" href="mailto:alex@example.com">Contact <span aria-hidden="true">↗</span></a>
+        <a className="contact-button" href="mailto:wangjunyong@example.com">Contact <span aria-hidden="true">↗</span></a>
       </header>
 
       <main className="projects-main" id="projects">
@@ -253,12 +253,12 @@ export default function ProjectsPage() {
 
       <footer className="site-footer" id="contact">
         <div className="footer-inner">
-          <div><Link className="footer-wordmark" href="/">Alex Chen<span>.</span></Link><p>© 2025 Alex Chen. Built with humanistic precision &amp; care.</p></div>
+          <div><Link className="footer-wordmark" href="/">Wang Jun Yong<span>.</span></Link><p>© 2025 Wang Jun Yong. Built with humanistic precision &amp; care.</p></div>
           <nav aria-label="Footer navigation">
             <Link href="/">Resume</Link>
             <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
             <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a className="footer-email" href="mailto:alex@example.com">Email Me <span aria-hidden="true">✉</span></a>
+            <a className="footer-email" href="mailto:wangjunyong@example.com">Email Me <span aria-hidden="true">✉</span></a>
           </nav>
         </div>
       </footer>
