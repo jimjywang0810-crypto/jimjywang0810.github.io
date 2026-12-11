@@ -238,7 +238,11 @@ export default function ProjectsPage() {
                   {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
                 </div>
                 <div className="project-actions">
-                  <a href={`#project-${project.number}`}>{project.primaryAction} <span aria-hidden="true">↗</span></a>
+                  {project.number === "01" ? (
+                    <Link href="/projects/lumina">{project.primaryAction} <span aria-hidden="true">↗</span></Link>
+                  ) : (
+                    <a href={`#project-${project.number}`}>{project.primaryAction} <span aria-hidden="true">↗</span></a>
+                  )}
                   {project.secondaryAction && <><span className="action-divider">/</span><a className="secondary-action" href="https://github.com" target="_blank" rel="noreferrer">{project.secondaryAction} <span aria-hidden="true">⌘</span></a></>}
                 </div>
               </div>
