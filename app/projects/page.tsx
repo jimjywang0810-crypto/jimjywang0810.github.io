@@ -176,19 +176,19 @@ export default function ProjectsPage() {
   return (
     <div className="portfolio-shell">
       <header className="site-header">
-        <Link className="wordmark" href="/">Wang Jun Yong<span>.</span></Link>
+        <Link className="wordmark" href="/">Jim Wang<span>.</span></Link>
         <nav className="main-nav" aria-label="Main navigation">
-          <Link href="/">Home</Link>
-          <Link className="active" href="/projects" aria-current="page">All Projects</Link>
+          <Link href="/">首頁</Link>
+          <Link className="active" href="/projects" aria-current="page">所有專案</Link>
         </nav>
-        <a className="contact-button" href="mailto:wangjunyong@example.com">Contact <span aria-hidden="true">↗</span></a>
+        <a className="contact-button" href="mailto:wangjunyong@example.com">聯繫我們 <span aria-hidden="true">↗</span></a>
       </header>
 
       <main className="projects-main" id="projects">
         <div className="page-intro">
-          <Link className="back-link" href="/">← <span>Return to Home &amp; Resume</span></Link>
-          <div className="eyebrow"><span />Project Index / 2021 – 2025</div>
-          <h1>Selected Works &amp; Case Studies</h1>
+          <Link className="back-link" href="/">← <span>返回首頁並繼續</span></Link>
+          <div className="eyebrow"><span />專案索引 / 2021 – 2025</div>
+          <h1>精選作品與案例研究</h1>
         </div>
 
         <div className="filter-row">
@@ -211,7 +211,7 @@ export default function ProjectsPage() {
               );
             })}
           </div>
-          <div className="production-status"><span />All 6 architectures verified in production</div>
+          <div className="production-status"><span />所有 6 種架構皆已在生產環境中驗證</div>
         </div>
 
         <section className="project-grid" aria-label="Selected projects">
@@ -253,9 +253,9 @@ export default function ProjectsPage() {
 
       <footer className="site-footer" id="contact">
         <div className="footer-inner">
-          <div><Link className="footer-wordmark" href="/">Wang Jun Yong<span>.</span></Link><p>© 2025 Wang Jun Yong. Built with humanistic precision &amp; care.</p></div>
+          <div><Link className="footer-wordmark" href="/">Jim Wang<span>.</span></Link><p>© 2025 Jim Wang. 以人文精神的精確與細膩打造而成。</p></div>
           <nav aria-label="Footer navigation">
-            <Link href="/">Resume</Link>
+            <Link href="/">回首頁</Link>
             <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
             <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
             <a className="footer-email" href="mailto:wangjunyong@example.com">Email Me <span aria-hidden="true">✉</span></a>

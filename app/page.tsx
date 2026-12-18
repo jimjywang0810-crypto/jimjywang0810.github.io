@@ -87,37 +87,37 @@ export default function Home() {
     <div className="portfolio-shell">
       <header className="site-header">
         <Link className="wordmark" href="/" aria-label="Alex Chen home">
-          Alex Chen<span>.</span>
+          Jim Wang<span>.</span>
         </Link>
         <nav className="main-nav" aria-label="Main navigation">
-          <Link className="active" href="/" aria-current="page">Home</Link>
-          <Link href="/projects">All Projects</Link>
+          <Link className="active" href="/" aria-current="page">首頁</Link>
+          <Link href="/projects">所有專案</Link>
         </nav>
-        <a className="contact-button" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <a className="contact-button" href="#contact">聯繫我們 <span aria-hidden="true">↗</span></a>
       </header>
 
       <main className="home-main">
         <section className="home-hero" aria-labelledby="home-title">
-          <div className="availability"><span aria-hidden="true" />Available for select engagements</div>
-          <p className="home-kicker">Senior Design Engineer · Frontend Architect</p>
-          <h1 id="home-title">Crafting digital instruments with humanistic precision.</h1>
+          <div className="availability"><span aria-hidden="true" />接受特定邀約</div>
+          <p className="home-kicker">資深設計工程師 · 前端架構師</p>
+          <h1 id="home-title">以人文精神的精準度，打造數位樂器。</h1>
           <p className="home-intro">
-            I bridge design systems, creative engineering, and high-performance interfaces to make complex products feel clear, capable, and human.
+            我結合設計系統、創意工程與高效能介面，讓複雜的產品變得清晰易懂、功能強大且充滿人性。
           </p>
           <div className="home-actions">
-            <a className="primary-link" href="#projects">View selected works <span aria-hidden="true">↓</span></a>
-            <a className="quiet-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+            <a className="primary-link" href="#projects">查看精選作品 <span aria-hidden="true">↓</span></a>
+            <a className="quiet-link" href="#contact">聯絡我們 <span aria-hidden="true">↗</span></a>
           </div>
-          <div className="home-hero-note"><span>Based in San Francisco</span><span>Working worldwide</span></div>
+          <div className="home-hero-note"><span>位於中華民國</span><span>在全球各地工作</span></div>
         </section>
 
         <section className="home-section home-work" id="projects" aria-labelledby="work-title">
           <div className="home-section-heading">
             <div>
-              <p className="section-label">Selected Work · 2021 — 2025</p>
-              <h2 id="work-title">Featured architecture &amp; interfaces</h2>
+              <p className="section-label">精選作品 · 2021 — 2025</p>
+              <h2 id="work-title">精選架構與介面</h2>
             </div>
-            <Link className="text-link" href="/projects">Explore all projects <span aria-hidden="true">↗</span></Link>
+            <Link className="text-link" href="/projects">探索所有專案 <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="home-project-grid">
             {featuredProjects.map((project) => (
@@ -155,10 +155,10 @@ export default function Home() {
         <section className="home-section home-about" aria-labelledby="about-title">
           <div className="home-section-heading">
             <div>
-              <p className="section-label">How I Work</p>
-              <h2 id="about-title">Thoughtful by nature. Practical by design.</h2>
+              <p className="section-label">我的工作方式</p>
+              <h2 id="about-title">天性體貼，設計務實。</h2>
             </div>
-            <p className="section-aside">I work across the boundaries of product design and engineering, helping teams build shared foundations without losing sight of the people using them.</p>
+            <p className="section-aside">我的工作橫跨產品設計與工程領域，協助團隊建立共同基礎，同時不忘關注實際的使用者。</p>
           </div>
           <div className="principle-grid">
             {principles.map((principle) => (
@@ -174,8 +174,8 @@ export default function Home() {
         <section className="home-section home-experience" aria-labelledby="experience-title">
           <div className="home-section-heading">
             <div>
-              <p className="section-label">Experience</p>
-              <h2 id="experience-title">A little about the path here.</h2>
+              <p className="section-label">經驗</p>
+              <h2 id="experience-title">談談這段歷程。</h2>
             </div>
             <a className="text-link" href="mailto:alex@chen.design?subject=Alex%20Chen%20Resume">Request full resume <span aria-hidden="true">↗</span></a>
           </div>
@@ -192,19 +192,19 @@ export default function Home() {
 
         <section className="home-contact" id="contact" aria-labelledby="contact-title">
           <div>
-            <p className="section-label">Initiate Collaboration</p>
-            <h2 id="contact-title">Let’s build something meaningful together.</h2>
-            <p>Currently available for select design systems consulting and senior design engineering roles.</p>
+            <p className="section-label">啟動合作</p>
+            <h2 id="contact-title">讓我們一起打造有意義的事物。</h2>
+            <p>目前可承接特定設計系統（Design Systems）的顧問工作，或擔任資深設計工程職務。</p>
           </div>
-          <a className="contact-email" href="mailto:alex@chen.design">alex@chen.design <span aria-hidden="true">↗</span></a>
+          <a className="contact-email" href="mailto:alex@chen.design">jimjywang0810@gmail.com <span aria-hidden="true">↗</span></a>
         </section>
       </main>
 
       <footer className="site-footer">
         <div className="footer-inner">
-          <div><Link className="footer-wordmark" href="/">Alex Chen<span>.</span></Link><p>© 2025 Alex Chen. Built with humanistic precision &amp; care.</p></div>
+          <div><Link className="footer-wordmark" href="/">Jim Wang<span>.</span></Link><p>© 2025 Jim Wang.以充滿人文精神的精確與細膩打造。</p></div>
           <nav aria-label="Footer navigation">
-            <Link href="/">Resume</Link><Link href="/projects">Projects</Link>
+            <Link href="/">回首頁</Link><Link href="/projects">專案</Link>
             <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
             <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
             <a className="footer-email" href="mailto:alex@chen.design">Email Me <span aria-hidden="true">↗</span></a>
